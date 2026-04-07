@@ -40,7 +40,8 @@ Salary & Bonus System
 Teacher salary is stored and used
 Bonus is calculated using Java Math functions
 OOP Concepts Implemented (Based on Actual Code)
-🔹 Core Concepts
+
+Core Concepts
 Encapsulation → Data stored in objects (Student, Teacher, etc.)
 Inheritance → All classes extend Person
 Polymorphism → displayInfo() and performance() overridden
@@ -49,7 +50,8 @@ Interface Usage
 Duty interface defines:
 void performance();
 Implemented by all roles → ensures uniform behavior
-🔹 Advanced Java Features Used
+
+Advanced Java Features Used
 Feature	Implementation
 ArrayList	Dynamic storage of students & teachers
 Scanner	User input handling
@@ -74,20 +76,32 @@ Project Structure
 University/
 │
 ├── Person.java
+
 ├── Duty.java
+
 ├── Student.java
+
 ├── Teacher.java
+
 ├── Administrative.java
+
 ├── SecurityG.java
+
 ├── BusDriverMama.java
+
 ├── Founder.java
+
 ├── Treasurer.java
+
 ├── Register.java
+
 ├── VC.java
+
 ├── Resource.java
+
 └── Main.java
 
-▶️ How to Run
+How to Run
 Open project in NetBeans / any Java IDE
 Run Main.java
 Use the console menu to interact with the system
