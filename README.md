@@ -128,8 +128,11 @@ while strictly incorporating all required OOP concepts, real-world class modelin
 according to the course instructor.
 
 Author
+
 Jubaida Begum
+
 Department of Computer Science & Engineering
+
 Leading University, Sylhet
 
 Conclusion
